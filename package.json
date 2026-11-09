@@ -1,0 +1,24 @@
+{
+  "name": "stiiven-ottens-mtarge25---hajurakenduste_alused",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/St11v3n/Stiiven-Ottens-MTARge25---Hajurakenduste_alused.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/St11v3n/Stiiven-Ottens-MTARge25---Hajurakenduste_alused/issues"
+  },
+  "homepage": "https://github.com/St11v3n/Stiiven-Ottens-MTARge25---Hajurakenduste_alused#readme",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}
