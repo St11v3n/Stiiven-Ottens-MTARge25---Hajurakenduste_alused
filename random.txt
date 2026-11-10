@@ -1,0 +1,16 @@
+
+"Istekohti" : 5,
+"Rattaid" : 4,
+Pakiruumi_maht : "Piisav...?",
+"Lisandvarustused" : (key, value),
+key : "karastusjook",
+value: "Coca Cola",
+Mark : "Toyota"
+
+
+
+<p>Istekohti: ${minuJson[0].Car["Istekohti"]}</p>
+<p>Rattaid: ${minuJson[0].Car["Rattaid"]} </p>`+//
+`<p>Pakiruumi maht: ${minuJson[0].Car.Pakiruumi_maht}</p>
+<p>Lisandvarustused: ${minuJson[0].Car["Lisandvarustused"]} </p>
+<p>Mark: ${minuJson[0].Car.Mark}</p>
