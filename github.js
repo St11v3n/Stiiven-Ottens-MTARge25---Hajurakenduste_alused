@@ -10,7 +10,7 @@ let fetchProfile = async () => {
         if (profileName != "") {
             await fetch(`https://api.github.com/users/${profileName}`)
                 .then((response)=>response.json())
-                .then(data) => (detchedData = data)
+                .then((data) => (detchedData = data))
             profileName = fetchedData.login
             profileId = fetchedData.profileId
             profileLink = fetchedData.html_url
@@ -26,6 +26,30 @@ let fetchProfile = async () => {
 
 function renderPage() {
     document.getElementById("gitdata").innerHTML = `
-    
+    <div>
+        <h1>Githubi profiilinuhkija</h1>
+        <p>Kelle järel nuhid? (kasutajanimi)</p>
+        <input/>
+        <div class="content">
+            <h1 id="name">Nimi: ${profileName}</h1>
+            <p id="id">ID: ${profileName}</p>
+            <p id="repos">Avalikke reposid: ${profileName}</p>
+            <p id="profileurl">Link: ${profileLink}
+                <a href="${profileName}" target="_blank">/users/</a>
+            
+            </p>
+        </div>
+    </div>
     `
 }
+
+fetchProfile();
+renderPage();
+
+function updateValue(e) {
+    profileName = e.target.value
+    fetchProfile();
+}
+
+const input = document.querySelector("input")
+input.addEventListener("change", updateValue)

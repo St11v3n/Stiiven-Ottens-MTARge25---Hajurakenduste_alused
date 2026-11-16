@@ -27,8 +27,30 @@
             </td>
             
         </tr>
+        <tr>
+            <td><div id="gitdata"></div></td>
+            <td><div id="consoleContent"></div></td>
+            
+        </tr>
     </table>
     <div id="app"></div>
     <script src="./carjson.js" type="module"></script>
+    <script src="./github.js" type="module"></script>
+    <script src="./readxml.js" type="module"></script>
 </body>
 </html>
+
+<div>
+    <h1>Githubi profiilinuhkija</h1>
+    <p>Kelle järel nuhid? (kasutajanimi)</p>
+    <input/>
+    <div class="content">
+        <h1 id="name">Nimi: ${profileName}</h1>
+        <p id="id">ID: ${profileName}</p>
+        <p id="repos">Avalikke reposid: ${profileName}</p>
+        <p id="profileurl">Link: ${profileLink}
+            <a href="${profileName}" target="_blank">/users/</a>
+        
+        </p>
+    </div>
+</div>
