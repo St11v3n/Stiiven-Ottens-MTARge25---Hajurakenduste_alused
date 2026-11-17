@@ -18,6 +18,7 @@
   "homepage": "https://github.com/St11v3n/Stiiven-Ottens-MTARge25---Hajurakenduste_alused#readme",
   "description": "",
   "dependencies": {
+    "bcrypt": "^6.0.0",
     "cors": "^2.8.6",
     "express": "^5.3.0"
   }
